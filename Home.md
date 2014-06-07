@@ -38,6 +38,4 @@
 
 ## Risoluto開発者向けドキュメント
 
-1. Risolutoの開発体制
-1. Risolutoの開発ポリシー
 1. Risolutoの開発に参加するには
