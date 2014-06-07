@@ -9,7 +9,7 @@
 1. [Risolutoとは](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%81%A8%E3%81%AF)
 1. [Risolutoのライセンス](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%81%AE%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9)
 1. [Risolutoのリリースポリシー](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%81%AE%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC)
-1. Risolutoのメンテナンス／サポートポリシー
+1. [Risolutoのメンテナンス／サポートポリシー](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%EF%BC%8F%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC)
 1. 困ったときは……（FAQ）
 
 ### Risolutoを使う
