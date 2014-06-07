@@ -14,7 +14,9 @@
 
 ## サポートポリシー
 
-Risolutoに関するサポートは、原則として[GitHubのIssues](https://github.com/Risoluto/Risoluto-Core/issues)で受け付けます。ただし、セキュリティに関する内容については[Risoluto Developers](mailto: security@risoluto.org)まで直接ご連絡ください。セキュリティに関する内容か判断に迷う場合もこちらにお願いします。
+[困ったときは……（FAQ）](https://github.com/Risoluto/Risoluto-Core/wiki/%E5%9B%B0%E3%81%A3%E3%81%9F%E3%81%A8%E3%81%8D%E3%81%AF%E2%80%A6%E2%80%A6%EF%BC%88FAQ%EF%BC%89)も合わせてご覧ください。
+
+Risolutoに関するサポートは、原則として[GitHubのIssues](https://github.com/Risoluto/Risoluto-Core/issues)で受け付けます。ただし、セキュリティに関する内容については[Risoluto Developers](mailto:security@risoluto.org)まで直接ご連絡ください。セキュリティに関する内容か判断に迷う場合もこちらにお願いします。
 
 Issuesにはいくつかのラベルが用意してあります。内容に応じて適切なラベルを付けていただくと対応がスムーズです。どのラベルが適切か不明な場合やラベルの付け方が不明な場合は、何も付けないでいただいて構いません。
 
