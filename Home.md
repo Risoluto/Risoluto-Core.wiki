@@ -14,7 +14,7 @@
 
 ### Risolutoを使う
 
-1. Risolutoを動作させるための推奨環境
+1. [Risolutoを動作させるための推奨環境](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%82%92%E5%8B%95%E4%BD%9C%E3%81%95%E3%81%9B%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E6%8E%A8%E5%A5%A8%E7%92%B0%E5%A2%83)
 1. Risolutoのインストール
 1. Risolutoのアップデート
 1. Risolutoのアンインストール
