@@ -27,11 +27,7 @@ RisolutoでPEAR/PEAR2のライブラリをインストールし使用したい�
         }
     ],
 
-その後、「require」または「require-dev」に下記のような定義を追加すると導入することが可能です。
-
-    "pear/Foo": "x.y.z",
-
-    "pear2/Bar": "x.y.z",
+その後、「require」または「require-dev」に`"pear/Foo": "x.y.z",`や`"pear2/Bar": "x.y.z",`のような定義を追加すると導入することが可能です。
 
 この方法以外にもPEAR/PEAR2のライブラリを使用する方法はありますが、Risolutoとしてはこの方法をオススメいたします。
 
