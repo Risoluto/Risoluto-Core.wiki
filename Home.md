@@ -7,7 +7,7 @@
 ### はじめに
 
 1. [Risolutoとは](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%81%A8%E3%81%AF)
-1. Risolutoのライセンス
+1. [Risolutoのライセンス](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%81%AE%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9)
 1. Risolutoで使われている用語
 1. Risolutoのバージョン番号付与ルール
 1. Risolutoのメンテナンス／サポートポリシー
