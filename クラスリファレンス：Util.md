@@ -8,9 +8,9 @@
 
 Utilクラス（Util.php）は、普段よく使う処理を簡単におこなうためのメソッドが格納されたクラスです。
 
-> このメソッドは歴史的経緯により非常に雑多で質の低いクラスになっています。
-> そのため、内容を整理し複数のクラスへ分割することが検討されています。
-> 本件に関する議論などについては Issue #9 をご覧ください。
+> このクラスは[Risoluto-Core v2.0.7](https://github.com/Risoluto/Risoluto-Core/releases/tag/v2.0.7)がリリースされた際に廃止されました。
+> このクラスは互換性のために残されていますが、将来のリリースで削除される予定です。
+> 今後は「Dateクラス(Date.php)」、「Fileクラス(File.php)」、「Textクラス(Text.php)」、「Urlクラス(Url.php)」、「Validateクラス(Validate.php)」を使用してください。
 
 ## クラス変数
 
