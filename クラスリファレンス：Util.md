@@ -39,7 +39,7 @@ Publicなクラスメソッドは下記の通りです。
 #### コード例
 
     $obj = new Util;
-    echo $obj->GetBaseUrl($_SESSION);
+    echo $obj->GetBaseUrl($_SERVER);
 
 ***
 
