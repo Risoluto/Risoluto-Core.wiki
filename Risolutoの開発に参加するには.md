@@ -17,7 +17,7 @@ RisolutoならびにRisolutoの開発に興味を持っていただきありが�
 * 希望するメールアドレス（@より前の部分）
 * Risolutoに関するご意見や参加するにあたって不安なことなど
 
-通常は[AUTHORSファイル](https://github.com/Risoluto/Risoluto-Core/blob/master/AUTHORS)内のメールアドレス宛にご連絡いただくのが一番手っ取り早くはありますが、[GitHubのIssues](https://github.com/Risoluto/Risoluto-Core/issues)でも[Twitter](https://twitter.com/risoluto_dev)や[Facebook](https://www.facebook.com/pages/Risoluto/184154274969159)などでも構いません。
+通常はプロジェクトマネージャ宛（メールアドレスは[AUTHORSファイル](https://github.com/Risoluto/Risoluto-Core/blob/master/AUTHORS)を参照）にご連絡いただくのが一番手っ取り早くはありますが、最初のご連絡については[Twitter](https://twitter.com/risoluto_dev)や[Facebook](https://www.facebook.com/pages/Risoluto/184154274969159)などからでも構いません。
 
 ### Risolutoのプロジェクト
 
