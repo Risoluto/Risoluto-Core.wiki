@@ -1,0 +1,52 @@
+[戻る](https://github.com/Risoluto/Risoluto-Core/wiki)
+
+***
+
+# クラスリファレンス：Text
+
+## 概要
+
+Textクラス（Text.php）は、テキスト処理に関するメソッドが格納されたクラスです。
+
+> このクラスは[Risoluto-Core v2.0.7](https://github.com/Risoluto/Risoluto-Core/releases/tag/v2.0.7)より、[Utilクラス（Util.php）](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%9AUtil)から分割される形で追加されました。
+
+## クラス変数
+
+Publicなクラス変数はありません。
+
+## クラスメソッド
+
+Publicなクラスメソッドは下記の通りです。
+
+***
+
+### AutoUrlLink()
+
+#### 概要
+
+引数で指定された文字列中のURLをリンクに変換する
+
+#### 引数
+
+1. 変換対象となる文字列
+1. リンククリック時に新規Windowでオープンさせるか（省略可能、true：新規ウィンドウ（デフォルト）、false：現在のウィンドウで）
+1. リンクタグに設定するアトリビュート（省略可能、デフォルト：null）
+
+#### 戻り値
+
+URLをリンクに変換した後の文字列
+
+#### コード例
+
+    // Return「<a href="http://example.com/" target="_blank">http://example.com/</a>」
+    echo Text::AutoUrlLink('http://example.com/');
+
+    // Return「<a href="http://example.com/">http://example.com/</a>」
+    echo Text::AutoUrlLink('http://example.com/', false);
+
+    // Return「<a href="http://example.com/" class="foobar">http://example.com/</a>」
+    echo Text::AutoUrlLink('http://example.com/', false, 'class="foobar"');
+
+***
+
+[戻る](https://github.com/Risoluto/Risoluto-Core/wiki)
