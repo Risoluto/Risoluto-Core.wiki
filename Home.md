@@ -19,6 +19,7 @@
 
 ### ブログチュートリアル
 1. [Risolutoのダウンロード](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)
+2. [ブログデータベースの作成](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%83%96%E3%83%AD%E3%82%B0%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%81%AE%E4%BD%9C%E6%88%90)
 
 （続きは執筆中）
 
