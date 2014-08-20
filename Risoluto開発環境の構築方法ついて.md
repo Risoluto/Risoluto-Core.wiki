@@ -36,7 +36,9 @@ php composer.phar install -o --dev
 chmod -R 777 ../../risoluto/data/
 ````
 
-ちがいは3行目です。通常のセットアップでは「--no-dev」オプションを使用しますが、Risolutoの開発においては「--dev」オプションを使用します。これにより、PHPUnitによるユニットテスト実行に必要となるパッケージがインストールされます。
+違いは3行目です。通常のセットアップでは「--no-dev」オプションを使用しますが、Risolutoの開発においては「--dev」オプションを使用します。これにより、PHPUnitによるユニットテスト実行に必要となるパッケージがインストールされます。
+
+また、開発の前に`php composer.phar update  -o --dev`と`php composer.phar self-update`を実行してComposerによってインストールされる外部プロダクトを最新化するクセを付けておいた方が良いかもしれません。
 
 ## データベースのセットアップ
 
