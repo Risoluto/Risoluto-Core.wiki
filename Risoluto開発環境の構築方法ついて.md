@@ -67,6 +67,8 @@ mysql -uroot -e 'CREATE TABLE IF NOT EXISTS `risoluto_db_test`.`risoluto_db_test
 
 以上のコマンドがエラーなく終了すればOKです。
 
+もし、MySQLの環境をカスタマイズする必要が生じた場合は、/path/to/dir/risoluto/lib/phpunit.xmlを参照してください。この中にDBのユーザ、パスワード、DB名、ホスト名などが定義されています。
+
 ## Risolutoの開発
 
 Risolutoの開発環境が整いましたので、自由にRisolutoの開発を行ってください。RisolutoのGitHubリポジトリへPushする際は、Risolutoの標準配布物以外のファイルが含まれないように注意してください。Risoluto Developersとしては、ソースのリポジトリと動作確認用の環境をはっきり分離することをオススメします。
