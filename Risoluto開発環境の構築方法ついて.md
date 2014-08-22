@@ -62,7 +62,7 @@ Risolutoのテストでは下記の条件を満たした状態でMySQLがセッ�
 mysql -uroot -e 'DROP DATABASE IF EXISTS risoluto_db_test;'
 mysql -uroot -e 'CREATE DATABASE IF NOT EXISTS risoluto_db_test;'
 mysql -uroot -e 'DROP TABLE IF EXISTS `risoluto_db_test`.`risoluto_db_test`'
-mysql -uroot -e 'CREATE TABLE IF NOT EXISTS `risoluto_db_test`.`risoluto_db_test` (`id` int(11) unsigned NOT NULL, `column1` varchar(100) DEFAULT NULL, `column2` varchar(100) DEFAULT NULL, PRIMARY KEY (`id`)) ENGINE=InnoDB DEFAULT CHARSET=utf8;'
+mysql -uroot -e 'CREATE TABLE IF NOT EXISTS `risoluto_db_test`.`risoluto_db_test` (`id` int(11) unsigned NOT NULL AUTO_INCREMENT, `column1` varchar(100) DEFAULT NULL, `column2` varchar(100) DEFAULT NULL, PRIMARY KEY (`id`)) ENGINE=InnoDB DEFAULT CHARSET=utf8;'
 ````
 
 以上のコマンドがエラーなく終了すればOKです。
