@@ -1,6 +1,6 @@
 ![Risoluto Logo](https://raw.githubusercontent.com/Risoluto/Risoluto-Artwork/master/logos/risoluto_logo.png)
 
-# Risolutoドキュメント
+# Risolutoドキュメント(Risoluto v2.0.7)
 
 ## Risolutoユーザ向けドキュメント
 
