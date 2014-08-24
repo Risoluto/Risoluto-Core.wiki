@@ -192,9 +192,6 @@ true：トランザクションが開始している／false:トランザクシ�
         $db = new Db;
         $db->Connect($db_conf->GetIni('DB'));
 
-        // トランザクションが開始しているかをチェック
-        var_dump($db->InTransaction());
-
         // トランザクションを開始
         $db->BeginTransaction();
 
