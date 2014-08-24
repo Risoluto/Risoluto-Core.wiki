@@ -98,7 +98,6 @@ Publicなクラスメソッドは下記の通りです。
         $db->Connect($db_conf->GetIni('DB'));
 
         // 属性値を取得
-　　　　 var_dump($db->GetAttribute());
         var_dump($db->GetAttribute('AUTOCOMMIT'));
 
         // 接続を解除する
