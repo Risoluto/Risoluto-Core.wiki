@@ -9,7 +9,7 @@
 Utilクラス（Util.php）は、普段よく使う処理を簡単におこなうためのメソッドが格納されたクラスです。
 
 > このクラスは[Risoluto-Core v2.0.7](https://github.com/Risoluto/Risoluto-Core/releases/tag/v2.0.7)がリリースされた際に廃止されました。
-> このクラスは互換性のために残されていますが、将来のリリースで削除される予定です。
+> このクラスは互換性のために残されていますが、v2.1.0で削除されました。
 > 今後は[「Dateクラス(Date.php)」](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%9ADate)、[「Fileクラス(File.php)」](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%9AFile)、[「Textクラス(Text.php)」](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%9AText)、[「Urlクラス(Url.php)」](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%9AUrl)、[「Validateクラス(Validate.php)」](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%9AValidate)を使用してください。
 
 ## クラス変数
