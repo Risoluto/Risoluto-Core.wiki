@@ -16,6 +16,7 @@
 
 1. [Risolutoを動作させるための推奨環境](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%82%92%E5%8B%95%E4%BD%9C%E3%81%95%E3%81%9B%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E6%8E%A8%E5%A5%A8%E7%92%B0%E5%A2%83)
 1. [Risolutoの入手とインストール／アップデート／アンインストール ](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%81%AE%E5%85%A5%E6%89%8B%E3%81%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%EF%BC%8F%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88%EF%BC%8F%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+1. [Risolutoを設定する](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)
 1. [Risolutoのスタイル](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%81%AE%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB)
 
 ### ブログチュートリアル(対象 v2.0.7)
