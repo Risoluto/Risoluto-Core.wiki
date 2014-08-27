@@ -14,18 +14,20 @@ Risolutoでは外部プロダクトを容易に導入するために、composer�
 
 RisolutoでPEAR/PEAR2のライブラリをインストールし使用したい場合は、composer.jsonに下記を追記してください。
 
-    "repositories": [
-        {
-            "type": "pear",
-            "url": "http://pear.php.net",
-            "vendor-alias": "pear"
-        },
-        {
-            "type": "pear",
-            "url": "http://pear2.php.net",
-            "vendor-alias": "pear2"
-        }
-    ],
+````
+"repositories": [
+    {
+        "type": "pear",
+        "url": "http://pear.php.net",
+        "vendor-alias": "pear"
+    },
+    {
+        "type": "pear",
+        "url": "http://pear2.php.net",
+        "vendor-alias": "pear2"
+    }
+],
+````
 
 その後、「require」または「require-dev」に`"pear/Foo": "x.y.z",`や`"pear2/Bar": "x.y.z",`のような定義を追加すると導入することが可能です。
 
