@@ -38,14 +38,16 @@ URLをリンクに変換した後の文字列
 
 #### コード例
 
-    // Return「<a href="http://example.com/" target="_blank">http://example.com/</a>」
-    echo Text::AutoUrlLink('http://example.com/');
+```` php
+// Return「<a href="http://example.com/" target="_blank">http://example.com/</a>」
+echo Text::AutoUrlLink('http://example.com/');
 
-    // Return「<a href="http://example.com/">http://example.com/</a>」
-    echo Text::AutoUrlLink('http://example.com/', false);
+// Return「<a href="http://example.com/">http://example.com/</a>」
+echo Text::AutoUrlLink('http://example.com/', false);
 
-    // Return「<a href="http://example.com/" class="foobar">http://example.com/</a>」
-    echo Text::AutoUrlLink('http://example.com/', false, 'class="foobar"');
+// Return「<a href="http://example.com/" class="foobar">http://example.com/</a>」
+echo Text::AutoUrlLink('http://example.com/', false, 'class="foobar"');
+````
 
 ***
 
