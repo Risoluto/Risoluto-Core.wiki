@@ -35,8 +35,10 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    $obj = new Session;
-    $obj->Start('/path/to/dir/foobar/', 'hoge');
+```` php
+$obj = new Session;
+$obj->Start('/path/to/dir/foobar/', 'hoge');
+````
 
 ***
 
@@ -57,8 +59,10 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    $obj = new Session;
-    $obj->Restart('/path/to/dir/foobar/', 'hoge');
+```` php
+$obj = new Session;
+$obj->Restart('/path/to/dir/foobar/', 'hoge');
+````
 
 ***
 
@@ -80,8 +84,10 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    $obj = new Session;
-    $obj->End();
+```` php
+$obj = new Session;
+$obj->End();
+````
 
 ***
 
@@ -102,8 +108,10 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    $obj = new Session;
-    $obj->Store('foobar', 'hoge');
+```` php
+$obj = new Session;
+$obj->Store('foobar', 'hoge');
+````
 
 ***
 
@@ -123,8 +131,10 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    $obj = new Session;
-    $obj->Load('foobar');
+```` php
+$obj = new Session;
+$obj->Load('foobar');
+````
 
 ***
 
@@ -144,8 +154,10 @@ true（存在する場合）、またはfalse（存在しない場合）
 
 #### コード例
 
-    $obj = new Session;
-    $obj->IsThere('foobar');
+```` php
+$obj = new Session;
+$obj->IsThere('foobar');
+````
 
 ***
 
@@ -165,8 +177,10 @@ true（存在する場合）、またはfalse（存在しない場合）
 
 #### コード例
 
-    $obj = new Session;
-    $obj->Revoke('foobar');
+```` php
+$obj = new Session;
+$obj->Revoke('foobar');
+````
 
 ***
 
@@ -188,8 +202,10 @@ true（存在する場合）、またはfalse（存在しない場合）
 
 #### コード例
 
-    $obj = new Session;
-    $obj->RevokeAll();
+```` php
+$obj = new Session;
+$obj->RevokeAll();
+````
 
 ***
 
