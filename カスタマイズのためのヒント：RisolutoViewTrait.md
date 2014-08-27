@@ -36,13 +36,13 @@ RisolutoViewTrait（RisolutoViewTrait.php）は、ユーザアプリケーショ
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            $this->RisolutoView();
-        }
+    public function play() {
+        $this->RisolutoView();
     }
+}
 ````
 
 ***
@@ -66,15 +66,15 @@ RisolutoViewTrait（RisolutoViewTrait.php）は、ユーザアプリケーショ
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            $obj = $this->InitTemplate('/path/to/dir/');
-            $this->AssignTemplate($obj, array('key' => 'value'));
-            $this->DispTemplate($obj, 'foobar.tpl');
-        }
+    public function play() {
+        $obj = $this->InitTemplate('/path/to/dir/');
+        $this->AssignTemplate($obj, array('key' => 'value'));
+        $this->DispTemplate($obj, 'foobar.tpl');
     }
+}
 ````
 
 ***
@@ -99,15 +99,15 @@ RisolutoViewTrait（RisolutoViewTrait.php）は、ユーザアプリケーショ
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            $obj = $this->InitTemplate('/path/to/dir/');
-            $this->AssignTemplate($obj, array('key' => 'value'));
-            $this->DispTemplate($obj, 'foobar.tpl');
-        }
+    public function play() {
+        $obj = $this->InitTemplate('/path/to/dir/');
+        $this->AssignTemplate($obj, array('key' => 'value'));
+        $this->DispTemplate($obj, 'foobar.tpl');
     }
+}
 ````
 
 ***
@@ -131,15 +131,15 @@ RisolutoViewTrait（RisolutoViewTrait.php）は、ユーザアプリケーショ
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            $obj = $this->InitTemplate('/path/to/dir/');
-            $this->AssignTemplate($obj, array('key' => 'value'));
-            $this->DispTemplate($obj, 'foobar.tpl');
-        }
+    public function play() {
+        $obj = $this->InitTemplate('/path/to/dir/');
+        $this->AssignTemplate($obj, array('key' => 'value'));
+        $this->DispTemplate($obj, 'foobar.tpl');
     }
+}
 ````
 
 ***
@@ -183,13 +183,13 @@ HTMLの<head>タグ内で使用する情報が格納された配列
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            var_dump($this->GetDefaultHeader());
-        }
+    public function play() {
+        var_dump($this->GetDefaultHeader());
     }
+}
 ````
 
 ***
@@ -215,14 +215,14 @@ GetDefaultHeader()などによって生成されたHTMLの<head>タグ内で使�
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            $header = $this->GetDefaultHeader();
-            $header = $this->ReplaceHeader($header, 'robots', 'NOINDEX,NOFOLLOW');
-        }
+    public function play() {
+        $header = $this->GetDefaultHeader();
+        $header = $this->ReplaceHeader($header, 'robots', 'NOINDEX,NOFOLLOW');
     }
+}
 ````
 
 ***
@@ -246,13 +246,13 @@ HTMLの<head>タグ内で使用する情報(robots)
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            var_dump($this->GetDefaultHeaderRobots());
-        }
+    public function play() {
+        var_dump($this->GetDefaultHeaderRobots());
     }
+}
 ````
 
 ***
@@ -276,13 +276,13 @@ HTMLの<head>タグ内で使用する情報(Description)
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            var_dump($this->GetDefaultHeaderDescription());
-        }
+    public function play() {
+        var_dump($this->GetDefaultHeaderDescription());
     }
+}
 ````
 
 ***
@@ -306,13 +306,13 @@ HTMLの<head>タグ内で使用する情報(Keywords)
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            var_dump($this->GetDefaultHeaderKeywords());
-        }
+    public function play() {
+        var_dump($this->GetDefaultHeaderKeywords());
     }
+}
 ````
 
 ***
@@ -336,13 +336,13 @@ HTMLの<head>タグ内で使用する情報(Author)
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            var_dump($this->GetDefaultHeaderAuthor());
-        }
+    public function play() {
+        var_dump($this->GetDefaultHeaderAuthor());
     }
+}
 ````
 
 ***
@@ -366,13 +366,13 @@ HTMLの<head>タグ内で使用する情報(Css)
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            var_dump($this->GetDefaultHeaderCss());
-        }
+    public function play() {
+        var_dump($this->GetDefaultHeaderCss());
     }
+}
 ````
 
 ***
@@ -396,13 +396,13 @@ HTMLの<head>タグ内で使用する情報(JavaScript)
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            var_dump($this->GetDefaultHeaderJavaScript());
-        }
+    public function play() {
+        var_dump($this->GetDefaultHeaderJavaScript());
     }
+}
 ````
 
 ***
@@ -426,13 +426,13 @@ HTMLの<head>タグ内で使用する情報(Favicon)
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            var_dump($this->GetDefaultHeaderFavicon());
-        }
+    public function play() {
+        var_dump($this->GetDefaultHeaderFavicon());
     }
+}
 ````
 
 ***
@@ -456,13 +456,13 @@ HTMLの<head>タグ内で使用する情報(title)
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            var_dump($this->GetDefaultHeaderTitle());
-        }
+    public function play() {
+        var_dump($this->GetDefaultHeaderTitle());
     }
+}
 ````
 
 ***
@@ -486,13 +486,13 @@ HTMLの<head>タグ内で使用する情報(モバイル判定情報)
 #### コード例
 
 ```` php
-    class Foo {
-        use \Risoluto\RisolutoViewTrait;
+class Foo {
+    use \Risoluto\RisolutoViewTrait;
 
-        public function play() {
-            var_dump($this->GetDefaultHeaderMobile());
-        }
+    public function play() {
+        var_dump($this->GetDefaultHeaderMobile());
     }
+}
 ````
 
 ***
