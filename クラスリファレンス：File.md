@@ -48,7 +48,9 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    echo File::StatChecker(array('path' => '/path/to/dir/foobar.ini', 'stat' => 'readable'));
+```` php
+echo File::StatChecker(array('path' => '/path/to/dir/foobar.ini', 'stat' => 'readable'));
+````
 
 ***
 
@@ -80,14 +82,16 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    File::FileOperator('make', '/path/to/dir/make.txt');
-    File::FileOperator('copy', '/path/to/dir/make.txt', '/path/to/dir/make_copy.txt');
-    File::FileOperator('copy_with_replace', '/path/to/dir/make.txt', '/path/to/dir/make_copy2.txt', 'FOOBAR');
-    File::FileOperator('move', '/path/to/dir/make_copy.txt', '/dev/null');
-    File::FileOperator('unlink', '/path/to/dir/make_copy2.txt');
-    File::FileOperator('mkdir', '/path/to/dir/make_dir');
-    File::FileOperator('rmdir', '/path/to/dir/make_dir');
-    File::FileOperator('symlink', '/path/to/dir/make.txt', '/path/to/dir/make.sl');
+```` php
+File::FileOperator('make', '/path/to/dir/make.txt');
+File::FileOperator('copy', '/path/to/dir/make.txt', '/path/to/dir/make_copy.txt');
+File::FileOperator('copy_with_replace', '/path/to/dir/make.txt', '/path/to/dir/make_copy2.txt', 'FOOBAR');
+File::FileOperator('move', '/path/to/dir/make_copy.txt', '/dev/null');
+File::FileOperator('unlink', '/path/to/dir/make_copy2.txt');
+File::FileOperator('mkdir', '/path/to/dir/make_dir');
+File::FileOperator('rmdir', '/path/to/dir/make_dir');
+File::FileOperator('symlink', '/path/to/dir/make.txt', '/path/to/dir/make.sl');
+````
 
 ***
 
