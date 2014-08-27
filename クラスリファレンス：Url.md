@@ -8,7 +8,7 @@
 
 Urlクラス（Url.php）は、URL操作に関するメソッドが格納されたクラスです。
 
-> このクラスは[Risoluto-Core v2.0.7](https://github.com/Risoluto/Risoluto-Core/releases/tag/v2.0.7)より、[Utilクラス（Util.php）](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%9AUtil)から分割される形で追加されました。
+> このクラスはRisoluto-Core v2.0.7より、[Utilクラス（Util.php）](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%9AUtil)から分割される形で追加されました。
 
 ## クラス変数
 
