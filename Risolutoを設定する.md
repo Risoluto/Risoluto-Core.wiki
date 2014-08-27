@@ -6,10 +6,11 @@
 
 Risolutoはデフォルトでもそれなりに動くようになっていますが、実際に使用する際は挙動を変更したくなることがあるかもしれません。すべての挙動を制御できるわけではないですが、頻繁に変更すると思われるものについてはRisolutoの設定ファイルにまとめられています。
 
-このページではRisolutoが用意している設定ファイルについて解説しています。
+このページではRisolutoが用意している設定ファイルやRisolutoの挙動を変更することができるファイルについて解説しています。
 
 ## risoluto.ini
 
+Risolutoの設定ファイルです。「[RISOLUTO_CONF](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9Aindex.php#%E5%AE%9A%E6%95%B0%E5%AE%9A%E7%BE%A9)」にあります。
 ````
 ; ===================================================================
 ; This file is part of Risoluto( http://www.risoluto.org/ )
@@ -99,7 +100,7 @@ RisolutoではCSSや画像などのセットを「テーマ」と呼称してい
 
 ## risoluto_db.ini
 
-このファイルはRisoluto-Core v2.1.0から追加されました。
+このファイルはRisoluto-Core v2.1.0から追加されました。「[RISOLUTO_CONF](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9Aindex.php#%E5%AE%9A%E6%95%B0%E5%AE%9A%E7%BE%A9)」にあります。
 
 Risolutoが用いるDB接続に関する設定を記述するファイルです。もし、複数のDB接続を使用したい場合は、「[DB]」のセクションを例えば「[DB_FOOBAR]」のように別名でコピーしてください。
 
@@ -165,7 +166,7 @@ DBのホスト名を指定します。「dsn」が指定された場合は無視
 
 ## ServiceStopファイル
 
-Risolutoでは「RISOLUTO_SYSROOT/ServiceStop」が存在している場合は、その時点のロードアベレージに関係なくサービスストップ状態にすることができます。
+Risolutoでは「[RISOLUTO_SYSROOT](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9Aindex.php#%E5%AE%9A%E6%95%B0%E5%AE%9A%E7%BE%A9)/ServiceStop」が存在している場合は、その時点のロードアベレージに関係なくサービスストップ状態にすることができます。
 
 空ファイルが存在していればよいので、例えば「バックアップ処理を走らせている間は無条件でサービスストップにする」などといったことが簡単に行えます。
 
@@ -173,7 +174,7 @@ Risolutoでは「RISOLUTO_SYSROOT/ServiceStop」が存在している場合は�
 
 この機能はRisoluto-Core v2.1.0以降で使用可能です。それ以前の場合は「[カスタマイズのためのヒント：index.php](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9Aindex.php)」を参照してください。
 
-Risolutoでは「RISOLUTO_SYSROOT/URL_CANONICAL」が存在している場合は、URLの正規化を行います。デフォルトでは「www.」から始まらないURLにてアクセスされた場合に、「wwwあり」のURLにステータスコード301でリダイレクトします。
+Risolutoでは「[RISOLUTO_SYSROOT](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9Aindex.php#%E5%AE%9A%E6%95%B0%E5%AE%9A%E7%BE%A9)/URL_CANONICAL」が存在している場合は、URLの正規化を行います。デフォルトでは「www.」から始まらないURLにてアクセスされた場合に、「wwwあり」のURLにステータスコード301でリダイレクトします。
 
 もし、「www」ではない別なホスト名／サブドメインにリダイレクトしたい場合は、そのホスト名／サブドメインを「URL_CANONICAL」ファイルに記述することで対応できます。例えば「example.com」でアクセスされたときに「subdomain.example.com」にリダイレクトしたい場合は、「USE_CANONICAL」ファイルに「subdomain」と書いておきます。
 
@@ -183,7 +184,7 @@ Risolutoでは「RISOLUTO_SYSROOT/URL_CANONICAL」が存在している場合は
 
 この機能はRisoluto-Core v2.1.0以降で使用可能です。
 
-「RISOLUTO_APPS」配下に配置されたアプリケーションは、適切に作成されており適切なURLを指定すれば表示することが可能です。しかし、場合によっては特定のディレクトリ内の一部またはすべてを無効にしたいことがあるかもしれません。「RisolutoIgnore」ファイルをつかうことで一部または全部を無効化することができます。
+「[RISOLUTO_APPS](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9Aindex.php#%E5%AE%9A%E6%95%B0%E5%AE%9A%E7%BE%A9)」配下に配置されたアプリケーションは、適切に作成されており適切なURLを指定すれば表示することが可能です。しかし、場合によっては特定のディレクトリ内の一部またはすべてを無効にしたいことがあるかもしれません。「RisolutoIgnore」ファイルをつかうことで一部または全部を無効化することができます。
 
 無効化したいファイルが存在するディレクトリに「RisolutoIgnore」という名称の空ファイルを作成します。これにより、そのディレクトリ内のすべてのクラスを呼び出すことができなくなります。サブディレクトリには影響しないので、無効化したいファイルが存在するすべてのディレクトリに配置する必要があります。
 
