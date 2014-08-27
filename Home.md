@@ -19,7 +19,7 @@
 1. [Risolutoを設定する](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)
 1. [Risolutoのスタイル](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%81%AE%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB)
 
-### ブログチュートリアル(対象 v2.0.7)
+### ブログチュートリアル(対象 Risoluto-Core v2.0.7)
 1. [Risolutoのダウンロード](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)
 2. [ブログデータベースの作成](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%83%96%E3%83%AD%E3%82%B0%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%81%AE%E4%BD%9C%E6%88%90)
 3. [ブログ記事一覧機能の作成](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%83%96%E3%83%AD%E3%82%B0%E8%A8%98%E4%BA%8B%E4%B8%80%E8%A6%A7%E6%A9%9F%E8%83%BD%E3%81%AE%E4%BD%9C%E6%88%90)
