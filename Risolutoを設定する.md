@@ -169,7 +169,7 @@ Risolutoでは「RISOLUTO_SYSROOT/ServiceStop」が存在している場合は�
 
 ## URL_CANONICALファイル
 
-この機能はRisoluto-Core v2.1.0以降で使用可能です。
+この機能はRisoluto-Core v2.1.0以降で使用可能です。それ以前の場合は「[カスタマイズのためのヒント：index.php](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9Aindex.php)」を参照してください。
 
 Risolutoでは「RISOLUTO_SYSROOT/URL_CANONICAL」が存在している場合は、URLの正規化を行います。デフォルトでは「www.」から始まらないURLにてアクセスされた場合に、「wwwあり」のURLにステータスコード301でリダイレクトします。
 
@@ -179,7 +179,7 @@ Risolutoでは「RISOLUTO_SYSROOT/URL_CANONICAL」が存在している場合は
 
 ## RisolutoIgnoreファイル
 
-この機能はRisoluto-Core v2.1.0以降で使用可能です。それ以前の場合は「[カスタマイズのためのヒント：index.php](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9Aindex.php)」を参照してください。
+この機能はRisoluto-Core v2.1.0以降で使用可能です。
 
 「RISOLUTO_APPS」配下に配置されたアプリケーションは、適切に作成されており適切なURLを指定すれば表示することが可能です。しかし、場合によっては特定のディレクトリ内の一部またはすべてを無効にしたいことがあるかもしれません。「RisolutoIgnore」ファイルをつかうことで一部または全部を無効化することができます。
 
