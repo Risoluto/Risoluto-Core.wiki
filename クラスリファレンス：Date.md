@@ -39,7 +39,9 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    echo Date::CnvYear(2014);
+```` php
+echo Date::CnvYear(2014);
+````
 
 ***
 
@@ -66,7 +68,9 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    echo Date::GenYear(true, '0000', '選択してください', 2000, 14, 2);
+```` php
+echo Date::GenYear(true, '0000', '選択してください', 2000, 14, 2);
+````
 
 ***
 
@@ -90,7 +94,9 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    echo Date::GenMonth(true, '00', '選択してください');
+```` php
+echo Date::GenMonth(true, '00', '選択してください');
+````
 
 ***
 
@@ -117,7 +123,9 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    echo Date::GenDay(true, '00', '選択してください', array('month' => 2, year => 2014));
+```` php
+echo Date::GenDay(true, '00', '選択してください', array('month' => 2, year => 2014));
+````
 
 ***
 
@@ -142,7 +150,9 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    echo Date::GenHour(true, '00', '選択してください', false);
+```` php
+echo Date::GenHour(true, '00', '選択してください', false);
+````
 
 ***
 
@@ -166,7 +176,9 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    echo Date::GenMinSec(true, '00', '選択してください');
+```` php
+echo Date::GenMinSec(true, '00', '選択してください');
+````
 
 ***
 
