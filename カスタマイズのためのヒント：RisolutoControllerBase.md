@@ -32,7 +32,9 @@ RisolutoControllerBaseクラス（RisolutoControllerBase.php）は、ユーザ�
 
 #### コード例
 
-    $param = $this->GetParam();
+```` php
+$param = $this->GetParam();
+````
 
 ***
 
@@ -41,6 +43,8 @@ RisolutoControllerBaseクラス（RisolutoControllerBase.php）は、ユーザ�
 #### 概要
 
 テンプレートエンジンを初期化する
+
+このメソッドはv2.1.0以降非推奨となり、メソッド本体は[RisolutoViewTrait](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9ARisolutoViewTrait)に移動されました。これは画面表示を伴わないアプリケーションを考慮したことにより構成を変更したためです。
 
 #### 引数
 
@@ -52,7 +56,11 @@ RisolutoControllerBaseクラス（RisolutoControllerBase.php）は、ユーザ�
 
 #### コード例
 
-    $obj = $this->InitTemplate('/path/to/dir/');
+```` php
+$obj = $this->InitTemplate('/path/to/dir/');
+$this->AssignTemplate($obj, array('key' => 'value'));
+$this->DispTemplate($obj, 'foobar.tpl');
+````
 
 ***
 
@@ -61,6 +69,8 @@ RisolutoControllerBaseクラス（RisolutoControllerBase.php）は、ユーザ�
 #### 概要
 
 テンプレートに値をアサインする
+
+このメソッドはv2.1.0以降非推奨となり、メソッド本体は[RisolutoViewTrait](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9ARisolutoViewTrait)に移動されました。これは画面表示を伴わないアプリケーションを考慮したことにより構成を変更したためです。
 
 #### 引数
 
@@ -73,8 +83,11 @@ RisolutoControllerBaseクラス（RisolutoControllerBase.php）は、ユーザ�
 
 #### コード例
 
-    $obj = $this->InitTemplate('/path/to/dir/');
-    $this->AssignTemplate($obj, array('key' => 'value'));
+```` php
+$obj = $this->InitTemplate('/path/to/dir/');
+$this->AssignTemplate($obj, array('key' => 'value'));
+$this->DispTemplate($obj, 'foobar.tpl');
+````
 
 ***
 
@@ -83,6 +96,8 @@ RisolutoControllerBaseクラス（RisolutoControllerBase.php）は、ユーザ�
 #### 概要
 
 Webブラウザに表示または表示内容を取得する
+
+このメソッドはv2.1.0以降非推奨となり、メソッド本体は[RisolutoViewTrait](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9ARisolutoViewTrait)に移動されました。これは画面表示を伴わないアプリケーションを考慮したことにより構成を変更したためです。
 
 #### 引数
 
@@ -96,9 +111,11 @@ Webブラウザに表示または表示内容を取得する
 
 #### コード例
 
-    $obj = $this->InitTemplate('/path/to/dir/');
-    $this->AssignTemplate($obj, array('key' => 'value'));
-    $this->DispTemplate($obj, 'foobar.tpl');
+```` php
+$obj = $this->InitTemplate('/path/to/dir/');
+$this->AssignTemplate($obj, array('key' => 'value'));
+$this->DispTemplate($obj, 'foobar.tpl');
+````
 
 ***
 
@@ -109,6 +126,8 @@ Webブラウザに表示または表示内容を取得する
 HTMLの<head>タグ内で使用する情報を取得する
 
 Risolutoに同梱されているヘッダ（header.tpl）内で使用するためのもので、AssignTemplate()メソッドにてアサインします。
+
+このメソッドはv2.1.0以降非推奨となり、メソッド本体は[RisolutoViewTrait](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9ARisolutoViewTrait)に移動されました。これは画面表示を伴わないアプリケーションを考慮したことにより構成を変更したためです。
 
 #### 引数
 
@@ -132,7 +151,9 @@ HTMLの<head>タグ内で使用する情報が格納された配列
 
 #### コード例
 
-    var_dump($this->GetDefaultHeader());
+```` php
+var_dump($this->GetDefaultHeader());
+````
 
 ***
 
