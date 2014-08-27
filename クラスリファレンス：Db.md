@@ -37,12 +37,14 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-        $db_conf = new Conf;
-        $db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
+```` php
+$db_conf = new Conf;
+$db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
 
-        // DBへ接続する
-        $db = new Db;
-        $db->Connect($db_conf->GetIni('DB'));
+// DBへ接続する
+$db = new Db;
+$db->Connect($db_conf->GetIni('DB'));
+````
 
 ***
 
@@ -62,15 +64,17 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-        $db_conf = new Conf;
-        $db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
+```` php
+$db_conf = new Conf;
+$db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
 
-        // DBへ接続する
-        $db = new Db;
-        $db->Connect($db_conf->GetIni('DB'));
+// DBへ接続する
+$db = new Db;
+$db->Connect($db_conf->GetIni('DB'));
 
-        // 接続を解除する
-        $db->DisConnect();
+// 接続を解除する
+$db->DisConnect();
+````
 
 ***
 
@@ -90,18 +94,20 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-        $db_conf = new Conf;
-        $db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
+```` php
+$db_conf = new Conf;
+$db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
 
-        // DBへ接続する
-        $db = new Db;
-        $db->Connect($db_conf->GetIni('DB'));
+// DBへ接続する
+$db = new Db;
+$db->Connect($db_conf->GetIni('DB'));
 
-        // 属性値を取得
-        var_dump($db->GetAttribute('AUTOCOMMIT'));
+// 属性値を取得
+var_dump($db->GetAttribute('AUTOCOMMIT'));
 
-        // 接続を解除する
-        $db->DisConnect();
+// 接続を解除する
+$db->DisConnect();
+````
 
 ***
 
@@ -122,18 +128,20 @@ true：正常終了／false:異常終了
 
 #### コード例
 
-        $db_conf = new Conf;
-        $db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
+```` php
+$db_conf = new Conf;
+$db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
 
-        // DBへ接続する
-        $db = new Db;
-        $db->Connect($db_conf->GetIni('DB'));
+// DBへ接続する
+$db = new Db;
+$db->Connect($db_conf->GetIni('DB'));
 
-        // 属性値を設定
-        $db->GetAttribute('PDO::ATTR_AUTOCOMMIT', true);
+// 属性値を設定
+$db->GetAttribute('PDO::ATTR_AUTOCOMMIT', true);
 
-        // 接続を解除する
-        $db->DisConnect();
+// 接続を解除する
+$db->DisConnect();
+````
 
 ***
 
@@ -153,18 +161,20 @@ true：正常終了／false:異常終了
 
 #### コード例
 
-        $db_conf = new Conf;
-        $db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
+```` php
+$db_conf = new Conf;
+$db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
 
-        // DBへ接続する
-        $db = new Db;
-        $db->Connect($db_conf->GetIni('DB'));
+// DBへ接続する
+$db = new Db;
+$db->Connect($db_conf->GetIni('DB'));
 
-        // トランザクションを開始
-        $db->BeginTransaction();
+// トランザクションを開始
+$db->BeginTransaction();
 
-        // 接続を解除する
-        $db->DisConnect();
+// 接続を解除する
+$db->DisConnect();
+````
 
 ***
 
@@ -184,21 +194,23 @@ true：トランザクションが開始している／false:トランザクシ�
 
 #### コード例
 
-        $db_conf = new Conf;
-        $db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
+```` php
+$db_conf = new Conf;
+$db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
 
-        // DBへ接続する
-        $db = new Db;
-        $db->Connect($db_conf->GetIni('DB'));
+// DBへ接続する
+$db = new Db;
+$db->Connect($db_conf->GetIni('DB'));
 
-        // トランザクションを開始
-        $db->BeginTransaction();
+// トランザクションを開始
+$db->BeginTransaction();
 
-        // トランザクションが開始しているかをチェック
-        var_dump($db->InTransaction());
+// トランザクションが開始しているかをチェック
+var_dump($db->InTransaction());
 
-        // 接続を解除する
-        $db->DisConnect();
+// 接続を解除する
+$db->DisConnect();
+````
 
 ***
 
@@ -218,21 +230,23 @@ true：正常終了／false:異常終了
 
 #### コード例
 
-        $db_conf = new Conf;
-        $db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
+```` php
+$db_conf = new Conf;
+$db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
 
-        // DBへ接続する
-        $db = new Db;
-        $db->Connect($db_conf->GetIni('DB'));
+// DBへ接続する
+$db = new Db;
+$db->Connect($db_conf->GetIni('DB'));
 
-        // トランザクションを開始
-        $db->BeginTransaction();
+// トランザクションを開始
+$db->BeginTransaction();
 
-        // トランザクションをコミット
-        $db->Commit();
+// トランザクションをコミット
+$db->Commit();
 
-        // 接続を解除する
-        $db->DisConnect();
+// 接続を解除する
+$db->DisConnect();
+````
 
 ***
 
@@ -252,21 +266,23 @@ true：正常終了／false:異常終了
 
 #### コード例
 
-        $db_conf = new Conf;
-        $db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
+```` php
+$db_conf = new Conf;
+$db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
 
-        // DBへ接続する
-        $db = new Db;
-        $db->Connect($db_conf->GetIni('DB'));
+// DBへ接続する
+$db = new Db;
+$db->Connect($db_conf->GetIni('DB'));
 
-        // トランザクションを開始
-        $db->BeginTransaction();
+// トランザクションを開始
+$db->BeginTransaction();
 
-        // トランザクションをロールバック
-        $db->RollBack();
+// トランザクションをロールバック
+$db->RollBack();
 
-        // 接続を解除する
-        $db->DisConnect();
+// 接続を解除する
+$db->DisConnect();
+````
 
 ***
 
@@ -286,18 +302,20 @@ true：正常終了／false:異常終了
 
 #### コード例
 
-        $db_conf = new Conf;
-        $db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
+```` php
+$db_conf = new Conf;
+$db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
 
-        // DBへ接続する
-        $db = new Db;
-        $db->Connect($db_conf->GetIni('DB'));
+// DBへ接続する
+$db = new Db;
+$db->Connect($db_conf->GetIni('DB'));
 
-        // 最後に挿入されたID値を取得
-        var_dump($db->LastInsertId());
+// 最後に挿入されたID値を取得
+var_dump($db->LastInsertId());
 
-        // 接続を解除する
-        $db->DisConnect();
+// 接続を解除する
+$db->DisConnect();
+````
 
 ***
 
@@ -317,18 +335,20 @@ true:正常終了／false:異常終了
 
 #### コード例
 
-        $db_conf = new Conf;
-        $db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
+```` php
+$db_conf = new Conf;
+$db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
 
-        // DBへ接続する
-        $db = new Db;
-        $db->Connect($db_conf->GetIni('DB'));
+// DBへ接続する
+$db = new Db;
+$db->Connect($db_conf->GetIni('DB'));
 
-        // SQLを実行
-        $db->exec('TRUNCATE risoluto_db_test;');
+// SQLを実行
+$db->exec('TRUNCATE risoluto_db_test;');
 
-        // 接続を解除する
-        $db->DisConnect();
+// 接続を解除する
+$db->DisConnect();
+````
 
 ***
 
@@ -351,18 +371,20 @@ SQLの実行結果／false:異常終了
 
 #### コード例
 
-        $db_conf = new Conf;
-        $db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
+```` php
+$db_conf = new Conf;
+$db_conf->Parse(RISOLUTO_CONF . 'risoluto_db.ini');
 
-        // DBへ接続する
-        $db = new Db;
-        $db->Connect($db_conf->GetIni('DB'));
+// DBへ接続する
+$db = new Db;
+$db->Connect($db_conf->GetIni('DB'));
 
-        // SQLを実行
-        $db->DoQuery('SELECT id, column1, column2 FROM risoluto_db_test WHERE id = :id;', array('id' => ':id', 'value' => 1, 'type' => \PDO::PARAM_INT));
+// SQLを実行
+$db->DoQuery('SELECT id, column1, column2 FROM risoluto_db_test WHERE id = :id;', array('id' => ':id', 'value' => 1, 'type' => \PDO::PARAM_INT));
 
-        // 接続を解除する
-        $db->DisConnect();
+// 接続を解除する
+$db->DisConnect();
+````
 
 ***
 
