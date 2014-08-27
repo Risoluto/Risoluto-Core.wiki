@@ -6,6 +6,6 @@
 
 ## 概要
 
-RisolutoModelBaseクラス（RisolutoModelBase.php）は、ユーザが作成するアプリケーションのモデルが継承することを想定したクラスです。v2.1.0から追加されました。現時点では、Risoluto::Dbクラスのインスタンスを作成する以外の事はしていません。
+RisolutoModelBaseクラス（RisolutoModelBase.php）は、ユーザが作成するアプリケーションのモデルが継承することを想定したクラスです。Risoluto-Core v2.1.0から追加されました。現時点では、Risoluto::Dbクラスのインスタンスを作成する以外の事はしていません。
 
 [戻る](https://github.com/Risoluto/Risoluto-Core/wiki)
