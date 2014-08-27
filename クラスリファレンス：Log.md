@@ -36,8 +36,10 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    $obj = new Log;
-    $obj->SetLogFile('/path/to/dir/foobar.log');
+```` php
+$obj = new Log;
+$obj->SetLogFile('/path/to/dir/foobar.log');
+````
 
 ***
 
@@ -61,8 +63,10 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    $obj = new Log;
-    $obj->SetCurrentLogLevel('debug');
+```` php
+$obj = new Log;
+$obj->SetCurrentLogLevel('debug');
+````
 
 ***
 
@@ -85,8 +89,10 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    $obj = new Log;
-    $obj->Log('debug', 'ALL YOUR BASE ARE BELONG TO US!');
+```` php
+$obj = new Log;
+$obj->Log('debug', 'ALL YOUR BASE ARE BELONG TO US!');
+````
 
 ***
 
