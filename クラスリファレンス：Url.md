@@ -36,7 +36,9 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    echo Url::GetBaseUrl($_SERVER);
+```` php
+echo Url::GetBaseUrl($_SERVER);
+````
 
 ***
 
@@ -58,7 +60,9 @@ Risoluto内の指定された画面へ遷移する
 
 #### コード例
 
+```` php
     echo Url::RedirectTo('FooBar', array('key1', 'key2'), array('val1', 'val2'));
+````
 
 ***
 
