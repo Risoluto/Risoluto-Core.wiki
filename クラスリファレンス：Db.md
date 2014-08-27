@@ -6,7 +6,7 @@
 
 ## 概要
 
-Dbクラス（Db.php）は、URL操作に関するメソッドが格納されたクラスです。v2.1.0以降で使用可能です。
+Dbクラス（Db.php）は、URL操作に関するメソッドが格納されたクラスです。Risoluto-Core v2.1.0以降で使用可能です。
 
 このクラスはPDO(PHP Data Objects)をラップしたものであるため、詳細については[PDOのドキュメント](http://php.net/manual/ja/book.pdo.php)を合わせて参照してください。
 
