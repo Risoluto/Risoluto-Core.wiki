@@ -26,7 +26,7 @@ if (version_compare(PHP_VERSION, '5.5.0', '<')) {
 
 ### URLの正規化
 
-この機能はRisoluto-Core v2.1.0より改善されました。詳細は[Risolutoを設定する - URL_CANONICALファイル](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B#url_canonical%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)をご覧ください。
+この機能はRisoluto-Core v2.1.0より改善されました。詳細は[URL_CANONICALファイル](https://github.com/Risoluto/Risoluto-Core/wiki/Risoluto%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B#url_canonical%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)をご覧ください。
 ```` php
 // // OPTIONAL: URLの正規化
 // if (isset($_SERVER['SERVER_NAME']) and !preg_match('/^www.*/i', $_SERVER['SERVER_NAME'])) {
