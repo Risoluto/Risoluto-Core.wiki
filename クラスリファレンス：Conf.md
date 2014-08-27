@@ -34,12 +34,14 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    $obj = new Conf;
-    if ($obj->GetParseStatus()) {
-        echo "parseされています";
-    } else {
-        echo "parseされていません";
-    }
+```` php
+$obj = new Conf;
+if ($obj->GetParseStatus()) {
+    echo "parseされています";
+} else {
+    echo "parseされていません";
+}
+````
 
 ***
 
@@ -59,12 +61,14 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    $obj = new Conf;
-    if ($obj->Parse('/path/to/dir/foobar.ini')) {
-        echo "parse成功";
-    } else {
-        echo "parse失敗";
-    }
+```` php
+$obj = new Conf;
+if ($obj->Parse('/path/to/dir/foobar.ini')) {
+    echo "parse成功";
+} else {
+    echo "parse失敗";
+}
+````
 
 ***
 
@@ -87,9 +91,11 @@ Iniファイル中から引数で指定した条件にマッチする値を取�
 
 #### コード例
 
-    $obj = new Conf;
-    $obj->Parse('/path/to/dir/foobar.ini');
-    echo $obj->GetIni('SECTION', 'KEY');
+```` php
+$obj = new Conf;
+$obj->Parse('/path/to/dir/foobar.ini');
+echo $obj->GetIni('SECTION', 'KEY');
+````
 
 ***
 
