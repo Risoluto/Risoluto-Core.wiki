@@ -167,9 +167,19 @@ Risolutoでは「RISOLUTO_SYSROOT/ServiceStop」が存在している場合は�
 
 空ファイルが存在していればよいので、例えば「バックアップ処理を走らせている間は無条件でサービスストップにする」などといったことが簡単に行えます。
 
-## RisolutoIgnoreファイル
+## URL_CANONICALファイル
 
 この機能はRisoluto-Core v2.1.0以降で使用可能です。
+
+Risolutoでは「RISOLUTO_SYSROOT/URL_CANONICAL」が存在している場合は、URLの正規化を行います。デフォルトでは「www.」から始まらないURLにてアクセスされた場合に、「wwwあり」のURLにステータスコード301でリダイレクトします。
+
+もし、「www」ではない別なホスト名／サブドメインにリダイレクトしたい場合は、そのホスト名／サブドメインを「URL_CANONICAL」ファイルに記述することで対応できます。例えば「example.com」でアクセスされたときに「subdomain.example.com」にリダイレクトしたい場合は、「USE_CANONICAL」ファイルに「subdomain」と書いておきます。
+
+単純な判定によるものなので、状況によっては不十分かもしれません。その際はmod_rewriteやユーザアプリケーションによるURLの正規化を検討してください。
+
+## RisolutoIgnoreファイル
+
+この機能はRisoluto-Core v2.1.0以降で使用可能です。それ以前の場合は「[カスタマイズのためのヒント：index.php](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9Aindex.php)」を参照してください。
 
 「RISOLUTO_APPS」配下に配置されたアプリケーションは、適切に作成されており適切なURLを指定すれば表示することが可能です。しかし、場合によっては特定のディレクトリ内の一部またはすべてを無効にしたいことがあるかもしれません。「RisolutoIgnore」ファイルをつかうことで一部または全部を無効化することができます。
 
