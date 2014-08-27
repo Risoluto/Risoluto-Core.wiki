@@ -36,7 +36,9 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    echo Validate::IsEmailAddr('foobar@example.com');
+```` php
+echo Validate::IsEmailAddr('foobar@example.com');
+````
 
 ***
 
@@ -56,7 +58,9 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    echo Validate::IsEmailAddr('abcdefg');
+```` php
+echo Validate::IsEmailAddr('abcdefg');
+````
 
 ***
 
@@ -76,7 +80,9 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    echo Validate::IsLeapYear(2014);
+```` php
+echo Validate::IsLeapYear(2014);
+````
 
 ***
 
@@ -100,7 +106,9 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    echo Validate::IsBetween(10, 0, 100);
+```` php
+echo Validate::IsBetween(10, 0, 100);
+````
 
 ***
 
