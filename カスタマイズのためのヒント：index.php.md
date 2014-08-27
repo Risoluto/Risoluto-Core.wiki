@@ -12,10 +12,12 @@
 
 ### PHPのバージョンチェック
 
-    // PHPバージョンが指定された以前のものであれば強制終了
-    if (version_compare(PHP_VERSION, '5.5.0', '<')) {
-        exit('Risoluto requires PHP 5.5.0 or later...');
-    }
+```` php
+// PHPバージョンが指定された以前のものであれば強制終了
+if (version_compare(PHP_VERSION, '5.5.0', '<')) {
+    exit('Risoluto requires PHP 5.5.0 or later...');
+}
+````
 
 ここではPHPのバージョン情報を取得し、PHP5.5系でない場合は処理を中断しています。
 
@@ -24,12 +26,14 @@
 
 ### URLの正規化
 
-    // // OPTIONAL: URLの正規化
-    // if (isset($_SERVER['SERVER_NAME']) and !preg_match('/^www.*/i', $_SERVER['SERVER_NAME'])) {
-    //     header('Location: ' . ((isset($_SERVER['HTTPS']) and !empty($_SERVER['HTTPS'])) ? 'https' : 'http')
-    //                         . '://www.' . $_SERVER['SERVER_NAME'] . $_SERVER['REQUEST_URI'], true, 301);
-    //     exit;
-    // }
+```` php
+// // OPTIONAL: URLの正規化
+// if (isset($_SERVER['SERVER_NAME']) and !preg_match('/^www.*/i', $_SERVER['SERVER_NAME'])) {
+//     header('Location: ' . ((isset($_SERVER['HTTPS']) and !empty($_SERVER['HTTPS'])) ? 'https' : 'http')
+//                         . '://www.' . $_SERVER['SERVER_NAME'] . $_SERVER['REQUEST_URI'], true, 301);
+//     exit;
+// }
+````
 
 URLの正規化（wwwなしでアクセスされた場合にwwwありのURLにリダイレクトさせる）が必要な場合は、ここのコメントアウトを解除することで簡単に実現できます。
 
@@ -37,23 +41,25 @@ URLの正規化（wwwなしでアクセスされた場合にwwwありのURLに�
 
 ### 定数定義
 
-    define('RISOLUTODIR', dirname(dirname(__FILE__)));
-    
-    define('RISOLUTO_DOCROOT', dirname(__FILE__));
-    define('RISOLUTO_SYSROOT', RISOLUTODIR . '/risoluto/');
-    
-    define('RISOLUTO_APPS', RISOLUTO_SYSROOT . 'apps/');
-    define('RISOLUTO_CLI', RISOLUTO_SYSROOT . 'cli/');
-    define('RISOLUTO_CONF', RISOLUTO_SYSROOT . 'conf/');
-    define('RISOLUTO_DATA', RISOLUTO_SYSROOT . 'data/');
-    define('RISOLUTO_LIB', RISOLUTO_SYSROOT . 'lib/');
-    
-    define('RISOLUTO_CACHE', RISOLUTO_DATA . 'cache/');
-    define('RISOLUTO_LOGS', RISOLUTO_DATA . 'logs/');
-    define('RISOLUTO_SESS', RISOLUTO_DATA . 'sess/');
-    define('RISOLUTO_UPLOAD', RISOLUTO_DATA . 'upload/');
-    
-    define('RISOLUTO_LIB_VENDOR', RISOLUTO_LIB . 'vendor/');
+```` php
+define('RISOLUTODIR', dirname(dirname(__FILE__)));
+
+define('RISOLUTO_DOCROOT', dirname(__FILE__));
+define('RISOLUTO_SYSROOT', RISOLUTODIR . '/risoluto/');
+
+define('RISOLUTO_APPS', RISOLUTO_SYSROOT . 'apps/');
+define('RISOLUTO_CLI', RISOLUTO_SYSROOT . 'cli/');
+define('RISOLUTO_CONF', RISOLUTO_SYSROOT . 'conf/');
+define('RISOLUTO_DATA', RISOLUTO_SYSROOT . 'data/');
+define('RISOLUTO_LIB', RISOLUTO_SYSROOT . 'lib/');
+
+define('RISOLUTO_CACHE', RISOLUTO_DATA . 'cache/');
+define('RISOLUTO_LOGS', RISOLUTO_DATA . 'logs/');
+define('RISOLUTO_SESS', RISOLUTO_DATA . 'sess/');
+define('RISOLUTO_UPLOAD', RISOLUTO_DATA . 'upload/');
+
+define('RISOLUTO_LIB_VENDOR', RISOLUTO_LIB . 'vendor/');
+````
 
 ここで各種定数を定義しています。Risolutoに関連するディレクトリに関する定数です。
 これらの定数はユーザアプリケーション側から使用することもできます。
