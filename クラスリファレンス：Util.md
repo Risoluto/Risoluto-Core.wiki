@@ -38,8 +38,10 @@ Publicなクラスメソッドは下記の通りです。
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->GetBaseUrl($_SERVER);
+```` php
+$obj = new Util;
+echo $obj->GetBaseUrl($_SERVER);
+````
 
 ***
 
@@ -61,8 +63,10 @@ Risoluto内の指定された画面へ遷移する
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->RedirectTo('FooBar', array('key1', 'key2'), array('val1', 'val2'));
+```` php
+$obj = new Util;
+echo $obj->RedirectTo('FooBar', array('key1', 'key2'), array('val1', 'val2'));
+````
 
 ***
 
@@ -94,8 +98,10 @@ Risoluto内の指定された画面へ遷移する
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->StatChecker(array('path' => '/path/to/dir/foobar.ini', 'stat' => 'readable'));
+```` php
+$obj = new Util;
+echo $obj->StatChecker(array('path' => '/path/to/dir/foobar.ini', 'stat' => 'readable'));
+````
 
 ***
 
@@ -127,15 +133,17 @@ Risoluto内の指定された画面へ遷移する
 
 #### コード例
 
-    $obj = new Util;
-    $obj->FileOperator('make', '/path/to/dir/make.txt');
-    $obj->FileOperator('copy', '/path/to/dir/make.txt', '/path/to/dir/make_copy.txt');
-    $obj->FileOperator('copy_with_replace', '/path/to/dir/make.txt', '/path/to/dir/make_copy2.txt', 'FOOBAR');
-    $obj->FileOperator('move', '/path/to/dir/make_copy.txt', '/dev/null');
-    $obj->FileOperator('unlink', '/path/to/dir/make_copy2.txt');
-    $obj->FileOperator('mkdir', '/path/to/dir/make_dir');
-    $obj->FileOperator('rmdir', '/path/to/dir/make_dir');
-    $obj->FileOperator('symlink', '/path/to/dir/make.txt', '/path/to/dir/make.sl');
+```` php
+$obj = new Util;
+$obj->FileOperator('make', '/path/to/dir/make.txt');
+$obj->FileOperator('copy', '/path/to/dir/make.txt', '/path/to/dir/make_copy.txt');
+$obj->FileOperator('copy_with_replace', '/path/to/dir/make.txt', '/path/to/dir/make_copy2.txt', 'FOOBAR');
+$obj->FileOperator('move', '/path/to/dir/make_copy.txt', '/dev/null');
+$obj->FileOperator('unlink', '/path/to/dir/make_copy2.txt');
+$obj->FileOperator('mkdir', '/path/to/dir/make_dir');
+$obj->FileOperator('rmdir', '/path/to/dir/make_dir');
+$obj->FileOperator('symlink', '/path/to/dir/make.txt', '/path/to/dir/make.sl');
+````
 
 ***
 
@@ -157,16 +165,18 @@ URLをリンクに変換した後の文字列
 
 #### コード例
 
-    $obj = new Util;
+```` php
+$obj = new Util;
 
-    // Return「<a href="http://example.com/" target="_blank">http://example.com/</a>」
-    echo $obj->AutoUrlLink('http://example.com/');
+// Return「<a href="http://example.com/" target="_blank">http://example.com/</a>」
+echo $obj->AutoUrlLink('http://example.com/');
 
-    // Return「<a href="http://example.com/">http://example.com/</a>」
-    echo $obj->AutoUrlLink('http://example.com/', false);
+// Return「<a href="http://example.com/">http://example.com/</a>」
+echo $obj->AutoUrlLink('http://example.com/', false);
 
-    // Return「<a href="http://example.com/" class="foobar">http://example.com/</a>」
-    echo $obj->AutoUrlLink('http://example.com/', false, 'class="foobar"');
+// Return「<a href="http://example.com/" class="foobar">http://example.com/</a>」
+echo $obj->AutoUrlLink('http://example.com/', false, 'class="foobar"');
+````
 
 ***
 
@@ -186,8 +196,10 @@ URLをリンクに変換した後の文字列
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->IsEmailAddr('foobar@example.com');
+```` php
+$obj = new Util;
+echo $obj->IsEmailAddr('foobar@example.com');
+````
 
 ***
 
@@ -207,8 +219,10 @@ URLをリンクに変換した後の文字列
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->IsEmailAddr('abcdefg');
+```` php
+$obj = new Util;
+echo $obj->IsEmailAddr('abcdefg');
+````
 
 ***
 
@@ -228,8 +242,10 @@ URLをリンクに変換した後の文字列
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->IsLeapYear(2014);
+```` php
+$obj = new Util;
+echo $obj->IsLeapYear(2014);
+````
 
 ***
 
@@ -253,8 +269,10 @@ URLをリンクに変換した後の文字列
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->IsBetween(10, 0, 100);
+```` php
+$obj = new Util;
+echo $obj->IsBetween(10, 0, 100);
+````
 
 ***
 
@@ -277,8 +295,10 @@ URLをリンクに変換した後の文字列
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->CnvYear(2014);
+```` php
+$obj = new Util;
+echo $obj->CnvYear(2014);
+````
 
 ***
 
@@ -305,8 +325,10 @@ URLをリンクに変換した後の文字列
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->GenYear(true, '0000', '選択してください', 2000, 14, 2);
+```` php
+$obj = new Util;
+echo $obj->GenYear(true, '0000', '選択してください', 2000, 14, 2);
+````
 
 ***
 
@@ -330,8 +352,10 @@ URLをリンクに変換した後の文字列
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->GenMonth(true, '00', '選択してください');
+```` php
+$obj = new Util;
+echo $obj->GenMonth(true, '00', '選択してください');
+````
 
 ***
 
@@ -358,8 +382,10 @@ URLをリンクに変換した後の文字列
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->GenDay(true, '00', '選択してください', array('month' => 2, year => 2014));
+```` php
+$obj = new Util;
+echo $obj->GenDay(true, '00', '選択してください', array('month' => 2, year => 2014));
+````
 
 ***
 
@@ -384,8 +410,10 @@ URLをリンクに変換した後の文字列
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->GenHour(true, '00', '選択してください', false);
+```` php
+$obj = new Util;
+echo $obj->GenHour(true, '00', '選択してください', false);
+````
 
 ***
 
@@ -409,8 +437,10 @@ URLをリンクに変換した後の文字列
 
 #### コード例
 
-    $obj = new Util;
-    echo $obj->GenMinSec(true, '00', '選択してください');
+```` php
+$obj = new Util;
+echo $obj->GenMinSec(true, '00', '選択してください');
+````
 
 ***
 
