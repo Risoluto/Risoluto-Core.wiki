@@ -12,7 +12,7 @@ RisolutoErrorLogTrait（RisolutoErrorLogTrait.php）は、ログ出力を簡単�
 
 下記のように使用します。
 
-````
+```` php
 <?php
 
 namespace Risoluto;
