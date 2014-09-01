@@ -24,10 +24,6 @@
 2. [ブログデータベースの作成](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%83%96%E3%83%AD%E3%82%B0%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%81%AE%E4%BD%9C%E6%88%90)
 3. [ブログ記事一覧機能の作成](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%83%96%E3%83%AD%E3%82%B0%E8%A8%98%E4%BA%8B%E4%B8%80%E8%A6%A7%E6%A9%9F%E8%83%BD%E3%81%AE%E4%BD%9C%E6%88%90)
 4. [ブログ記事新規投稿機能の作成](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%83%96%E3%83%AD%E3%82%B0%E8%A8%98%E4%BA%8B%E6%96%B0%E8%A6%8F%E6%8A%95%E7%A8%BF%E6%A9%9F%E8%83%BD%E3%81%AE%E4%BD%9C%E6%88%90)
-5. ブログ記事編集機能の作成
-6. ブログ記事削除機能の作成
-
-（続きは執筆中）
 
 ### クラスリファレンス
 
