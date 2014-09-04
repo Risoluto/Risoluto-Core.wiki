@@ -48,11 +48,15 @@ echo Url::GetBaseUrl($_SERVER);
 
 Risoluto内の指定された画面へ遷移する
 
+> Risoluto-Core v2.1.0以前のRedirectTo()は致命的なバグがあるため、第2及び第3引数を指定した場合に正常に動作しませんでした。
+> Risoluto-Core v2.1.1にてバグは修正され、そのタイミングで機能拡充がなされました。このリファレンスにはRisoluto-Core v2.1.1の情報が記載されています。
+
 #### 引数
 
 1. リダイレクト先の画面識別子（省略可能）
-1. リダイレクト時に付与するGETパラメタのキー（省略可能）
-1. リダイレクト時に付与するGETパラメタの値（省略可能）
+1. リダイレクト時に付与するパラメタが格納された連想配列（省略可能）
+1. リダイレクト時に付与するHTTPステータスコード（省略可能、デフォルトは'302'）
+1. $_SERVER相当の情報が含まれた連想配列（省略可能、'HTTP_HOST'／'SERVER_PORT'／'PHP_SELF'の情報が必要）
 
 #### 戻り値
 
@@ -61,7 +65,7 @@ Risoluto内の指定された画面へ遷移する
 #### コード例
 
 ```` php
-    echo Url::RedirectTo('FooBar', array('key1', 'key2'), array('val1', 'val2'));
+    Url::RedirectTo('FooBar', array('key1' => 'val1', 'key2' => 'val2'), '303');
 ````
 
 ***
