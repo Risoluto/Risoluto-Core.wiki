@@ -18,9 +18,11 @@ Publicなクラス変数はありません。
 
 Publicなクラスメソッドは下記の通りです。
 
+> Risoluto-Core v2.2.0よりメソッド名がcamelCase（lower-camelcase）になりました。それ以前のバージョンでは先頭が大文字です（upper-camelcase）
+
 ***
 
-### StatChecker()
+### statChecker()
 
 #### 概要
 
@@ -49,12 +51,12 @@ Publicなクラスメソッドは下記の通りです。
 #### コード例
 
 ```` php
-echo File::StatChecker(array('path' => '/path/to/dir/foobar.ini', 'stat' => 'readable'));
+echo File::statChecker(array('path' => '/path/to/dir/foobar.ini', 'stat' => 'readable'));
 ````
 
 ***
 
-### FileOperator()
+### fileOperator()
 
 #### 概要
 
@@ -83,14 +85,14 @@ echo File::StatChecker(array('path' => '/path/to/dir/foobar.ini', 'stat' => 'rea
 #### コード例
 
 ```` php
-File::FileOperator('make', '/path/to/dir/make.txt');
-File::FileOperator('copy', '/path/to/dir/make.txt', '/path/to/dir/make_copy.txt');
-File::FileOperator('copy_with_replace', '/path/to/dir/make.txt', '/path/to/dir/make_copy2.txt', 'FOOBAR');
-File::FileOperator('move', '/path/to/dir/make_copy.txt', '/dev/null');
-File::FileOperator('unlink', '/path/to/dir/make_copy2.txt');
-File::FileOperator('mkdir', '/path/to/dir/make_dir');
-File::FileOperator('rmdir', '/path/to/dir/make_dir');
-File::FileOperator('symlink', '/path/to/dir/make.txt', '/path/to/dir/make.sl');
+File::fileOperator('make', '/path/to/dir/make.txt');
+File::fileOperator('copy', '/path/to/dir/make.txt', '/path/to/dir/make_copy.txt');
+File::fileOperator('copy_with_replace', '/path/to/dir/make.txt', '/path/to/dir/make_copy2.txt', 'FOOBAR');
+File::fileOperator('move', '/path/to/dir/make_copy.txt', '/dev/null');
+File::fileOperator('unlink', '/path/to/dir/make_copy2.txt');
+File::fileOperator('mkdir', '/path/to/dir/make_dir');
+File::fileOperator('rmdir', '/path/to/dir/make_dir');
+File::fileOperator('symlink', '/path/to/dir/make.txt', '/path/to/dir/make.sl');
 ````
 
 ***
