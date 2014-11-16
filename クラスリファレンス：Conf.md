@@ -16,9 +16,10 @@ Publicなクラス変数はありません。
 
 Publicなクラスメソッドは下記の通りです。
 
+> Risoluto-Core v2.2.0よりメソッド名がcamelCase（lower-camelcase）になりました。それ以前のバージョンでは先頭が大文字です（upper-camelcase）
 ***
 
-### GetParseStatus()
+### getParseStatus()
 
 #### 概要
 
@@ -36,7 +37,7 @@ Publicなクラスメソッドは下記の通りです。
 
 ```` php
 $obj = new Conf;
-if ($obj->GetParseStatus()) {
+if ($obj->getParseStatus()) {
     echo "parseされています";
 } else {
     echo "parseされていません";
@@ -45,7 +46,7 @@ if ($obj->GetParseStatus()) {
 
 ***
 
-### Parse()
+### parse()
 
 #### 概要
 
@@ -63,7 +64,7 @@ if ($obj->GetParseStatus()) {
 
 ```` php
 $obj = new Conf;
-if ($obj->Parse('/path/to/dir/foobar.ini')) {
+if ($obj->parse('/path/to/dir/foobar.ini')) {
     echo "parse成功";
 } else {
     echo "parse失敗";
@@ -72,7 +73,7 @@ if ($obj->Parse('/path/to/dir/foobar.ini')) {
 
 ***
 
-### GetIni()
+### getIni()
 
 #### 概要
 
@@ -93,8 +94,8 @@ Iniファイル中から引数で指定した条件にマッチする値を取�
 
 ```` php
 $obj = new Conf;
-$obj->Parse('/path/to/dir/foobar.ini');
-echo $obj->GetIni('SECTION', 'KEY');
+$obj->parse('/path/to/dir/foobar.ini');
+echo $obj->getIni('SECTION', 'KEY');
 ````
 
 ***
