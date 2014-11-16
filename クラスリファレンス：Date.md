@@ -18,9 +18,11 @@ Publicなクラス変数はありません。
 
 Publicなクラスメソッドは下記の通りです。
 
+> Risoluto-Core v2.2.0よりメソッド名がcamelCase（lower-camelcase）になりました。それ以前のバージョンでは先頭が大文字です（upper-camelcase）
+
 ***
 
-### CnvYear()
+### cnvYear()
 
 #### 概要
 
@@ -40,12 +42,12 @@ Publicなクラスメソッドは下記の通りです。
 #### コード例
 
 ```` php
-echo Date::CnvYear(2014);
+echo Date::cnvYear(2014);
 ````
 
 ***
 
-### GenYear()
+### genYear()
 
 #### 概要
 
@@ -69,12 +71,12 @@ echo Date::CnvYear(2014);
 #### コード例
 
 ```` php
-echo Date::GenYear(true, '0000', '選択してください', 2000, 14, 2);
+echo Date::genYear(true, '0000', '選択してください', 2000, 14, 2);
 ````
 
 ***
 
-### GenMonth()
+### genMonth()
 
 #### 概要
 
@@ -95,12 +97,12 @@ echo Date::GenYear(true, '0000', '選択してください', 2000, 14, 2);
 #### コード例
 
 ```` php
-echo Date::GenMonth(true, '00', '選択してください');
+echo Date::genMonth(true, '00', '選択してください');
 ````
 
 ***
 
-### GenDay()
+### genDay()
 
 #### 概要
 
@@ -124,12 +126,12 @@ echo Date::GenMonth(true, '00', '選択してください');
 #### コード例
 
 ```` php
-echo Date::GenDay(true, '00', '選択してください', array('month' => 2, year => 2014));
+echo Date::genDay(true, '00', '選択してください', array('month' => 2, year => 2014));
 ````
 
 ***
 
-### GenHour()
+### genHour()
 
 #### 概要
 
@@ -151,12 +153,12 @@ echo Date::GenDay(true, '00', '選択してください', array('month' => 2, ye
 #### コード例
 
 ```` php
-echo Date::GenHour(true, '00', '選択してください', false);
+echo Date::genHour(true, '00', '選択してください', false);
 ````
 
 ***
 
-### GenMinSec()
+### genMinSec()
 
 #### 概要
 
@@ -177,7 +179,7 @@ echo Date::GenHour(true, '00', '選択してください', false);
 #### コード例
 
 ```` php
-echo Date::GenMinSec(true, '00', '選択してください');
+echo Date::genMinSec(true, '00', '選択してください');
 ````
 
 ***
