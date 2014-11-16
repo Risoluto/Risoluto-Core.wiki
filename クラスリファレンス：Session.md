@@ -16,9 +16,11 @@ Publicなクラス変数はありません。
 
 Publicなクラスメソッドは下記の通りです。
 
+> Risoluto-Core v2.2.0よりメソッド名がcamelCase（lower-camelcase）になりました。それ以前のバージョンでは先頭が大文字です（upper-camelcase）
+
 ***
 
-### Start()
+### start()
 
 #### 概要
 
@@ -37,12 +39,12 @@ Publicなクラスメソッドは下記の通りです。
 
 ```` php
 $obj = new Session;
-$obj->Start('/path/to/dir/foobar/', 'hoge');
+$obj->start('/path/to/dir/foobar/', 'hoge');
 ````
 
 ***
 
-### Restart()
+### restart()
 
 #### 概要
 
@@ -61,12 +63,12 @@ $obj->Start('/path/to/dir/foobar/', 'hoge');
 
 ```` php
 $obj = new Session;
-$obj->Restart('/path/to/dir/foobar/', 'hoge');
+$obj->restart('/path/to/dir/foobar/', 'hoge');
 ````
 
 ***
 
-### End()
+### end()
 
 #### 概要
 
@@ -86,12 +88,12 @@ $obj->Restart('/path/to/dir/foobar/', 'hoge');
 
 ```` php
 $obj = new Session;
-$obj->End();
+$obj->end();
 ````
 
 ***
 
-### Store()
+### store()
 
 #### 概要
 
@@ -110,12 +112,12 @@ $obj->End();
 
 ```` php
 $obj = new Session;
-$obj->Store('foobar', 'hoge');
+$obj->store('foobar', 'hoge');
 ````
 
 ***
 
-### Load()
+### load()
 
 #### 概要
 
@@ -133,12 +135,12 @@ $obj->Store('foobar', 'hoge');
 
 ```` php
 $obj = new Session;
-$obj->Load('foobar');
+$obj->load('foobar');
 ````
 
 ***
 
-### IsThere()
+### isThere()
 
 #### 概要
 
@@ -156,12 +158,12 @@ true（存在する場合）、またはfalse（存在しない場合）
 
 ```` php
 $obj = new Session;
-$obj->IsThere('foobar');
+$obj->isThere('foobar');
 ````
 
 ***
 
-### Revoke()
+### revoke()
 
 #### 概要
 
@@ -179,12 +181,12 @@ $obj->IsThere('foobar');
 
 ```` php
 $obj = new Session;
-$obj->Revoke('foobar');
+$obj->revoke('foobar');
 ````
 
 ***
 
-### RevokeAll()
+### revokeAll()
 
 #### 概要
 
@@ -204,7 +206,7 @@ $obj->Revoke('foobar');
 
 ```` php
 $obj = new Session;
-$obj->RevokeAll();
+$obj->revokeAll();
 ````
 
 ***
