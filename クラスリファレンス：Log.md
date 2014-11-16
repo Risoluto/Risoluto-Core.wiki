@@ -16,9 +16,11 @@ Publicなクラス変数はありません。
 
 Publicなクラスメソッドは下記の通りです。
 
+> Risoluto-Core v2.2.0よりメソッド名がcamelCase（lower-camelcase）になりました。それ以前のバージョンでは先頭が大文字です（upper-camelcase）
+
 ***
 
-### SetLogFile()
+### setLogFile()
 
 #### 概要
 
@@ -38,12 +40,12 @@ Publicなクラスメソッドは下記の通りです。
 
 ```` php
 $obj = new Log;
-$obj->SetLogFile('/path/to/dir/foobar.log');
+$obj->setLogFile('/path/to/dir/foobar.log');
 ````
 
 ***
 
-### SetCurrentLogLevel()
+### setCurrentLogLevel()
 
 #### 概要
 
@@ -65,12 +67,12 @@ $obj->SetLogFile('/path/to/dir/foobar.log');
 
 ```` php
 $obj = new Log;
-$obj->SetCurrentLogLevel('debug');
+$obj->setCurrentLogLevel('debug');
 ````
 
 ***
 
-### Log()
+### log()
 
 #### 概要
 
@@ -91,7 +93,7 @@ $obj->SetCurrentLogLevel('debug');
 
 ```` php
 $obj = new Log;
-$obj->Log('debug', 'ALL YOUR BASE ARE BELONG TO US!');
+$obj->log('debug', 'ALL YOUR BASE ARE BELONG TO US!');
 ````
 
 ***
