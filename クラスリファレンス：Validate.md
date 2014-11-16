@@ -18,9 +18,11 @@ Publicなクラス変数はありません。
 
 Publicなクラスメソッドは下記の通りです。
 
+> Risoluto-Core v2.2.0よりメソッド名がcamelCase（lower-camelcase）になりました。それ以前のバージョンでは先頭が大文字です（upper-camelcase）
+
 ***
 
-### IsEmailAddr()
+### isEmailAddr()
 
 #### 概要
 
@@ -37,12 +39,12 @@ Publicなクラスメソッドは下記の通りです。
 #### コード例
 
 ```` php
-echo Validate::IsEmailAddr('foobar@example.com');
+echo Validate::isEmailAddr('foobar@example.com');
 ````
 
 ***
 
-### IsHalfWidth()
+### isHalfWidth()
 
 #### 概要
 
@@ -59,12 +61,12 @@ echo Validate::IsEmailAddr('foobar@example.com');
 #### コード例
 
 ```` php
-echo Validate::IsEmailAddr('abcdefg');
+echo Validate::isEmailAddr('abcdefg');
 ````
 
 ***
 
-### IsLeapYear()
+### isLeapYear()
 
 #### 概要
 
@@ -81,12 +83,12 @@ echo Validate::IsEmailAddr('abcdefg');
 #### コード例
 
 ```` php
-echo Validate::IsLeapYear(2014);
+echo Validate::isLeapYear(2014);
 ````
 
 ***
 
-### IsBetween()
+### isBetween()
 
 #### 概要
 
@@ -107,7 +109,7 @@ echo Validate::IsLeapYear(2014);
 #### コード例
 
 ```` php
-echo Validate::IsBetween(10, 0, 100);
+echo Validate::isBetween(10, 0, 100);
 ````
 
 ***
