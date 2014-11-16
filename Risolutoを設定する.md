@@ -54,6 +54,16 @@ max_loadavg = 3
 ; outboards : 使用するテーマが格納されたディレクトリ名を指定
 [THEME]
 outboards = "vendor"
+
+;☆認証関連の設定
+; 【設定項目解説】
+; provider : 認証プロバイダーを指定
+; users : ユーザ情報定義が含まれるリソース
+; groups : グループ情報定義が含まれるリソース
+[AUTH]
+provider = "Risoluto\\AuthDb"
+users = "risoluto_users"
+groups = "risoluto_groups"
 ````
 
 ### Seq関係の設定
@@ -98,13 +108,29 @@ RisolutoではCSSや画像などのセットを「テーマ」と呼称してい
 
 デフォルトでは「vendor」というテーマが指定されています。ユーザが独自のテーマを作成した場合は、この設定を変更することでそのテーマを使用できるようになります。
 
+### 認証関係の設定
+
+Risoluto-Core v2.2.0より追加されました。
+
+#### provider
+
+認証に使うプロバイダを指定します。現時点では「Risoluto\\AuthDb」のみが使用可能です。
+
+#### users
+
+ユーザ情報が保存されているファイルやテーブル名などを指定します。この情報は、認証プロバイダによって解釈が異なります。
+
+#### groups
+
+グループ情報が保存されているファイルやテーブル名などを指定します。この情報は、認証プロバイダによって解釈が異なります。
+
 ## risoluto_db.ini
 
 このファイルはRisoluto-Core v2.1.0から追加されました。「[RISOLUTO_CONF](https://github.com/Risoluto/Risoluto-Core/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%EF%BC%9Aindex.php#%E5%AE%9A%E6%95%B0%E5%AE%9A%E7%BE%A9)」にあります。
 
 Risolutoが用いるDB接続に関する設定を記述するファイルです。もし、複数のDB接続を使用したい場合は、「[DB]」のセクションを例えば「[DB_FOOBAR]」のように別名でコピーしてください。
 
-この設定については「Conf::GetIni()」でセクション名のみを指定する形で使用することを想定しています。
+この設定については「Conf::getIni()」でセクション名のみを指定する形で使用することを想定しています。
 
 ````
 ; ===================================================================
@@ -123,14 +149,16 @@ Risolutoが用いるDB接続に関する設定を記述するファイルです�
 ; pass       : DB接続パスワード
 ; dbname     : DB名
 ; host       : DBホスト名
+; charset    : キャラクタセット
 ; persistent : 永続的な接続を使うか（true or false）
 [DB]
-dsn = ""
+dsn = "mysql:dbname=risoluto_db_test;hostname=localhost;charset=utf8"
 driver = "mysql"
 user = "root"
 pass = ""
 dbname = "risoluto_db_test"
 host = "localhost"
+charset = "utf8"
 persistent = true
 ````
 
@@ -159,6 +187,10 @@ DB名を指定します。「dsn」が指定された場合は無視されます
 #### host
 
 DBのホスト名を指定します。「dsn」が指定された場合は無視されます。
+
+#### charset
+
+DB接続時のキャラクタセットを指定します。Risoluto-Core v2.2.0から追加されました。
 
 #### persistent
 
