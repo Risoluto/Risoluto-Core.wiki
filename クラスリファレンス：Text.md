@@ -18,9 +18,11 @@ Publicなクラス変数はありません。
 
 Publicなクラスメソッドは下記の通りです。
 
+> Risoluto-Core v2.2.0よりメソッド名がcamelCase（lower-camelcase）になりました。それ以前のバージョンでは先頭が大文字です（upper-camelcase）
+
 ***
 
-### AutoUrlLink()
+### autoUrlLink()
 
 #### 概要
 
@@ -40,13 +42,13 @@ URLをリンクに変換した後の文字列
 
 ```` php
 // Return「<a href="http://example.com/" target="_blank">http://example.com/</a>」
-echo Text::AutoUrlLink('http://example.com/');
+echo Text::autoUrlLink('http://example.com/');
 
 // Return「<a href="http://example.com/">http://example.com/</a>」
-echo Text::AutoUrlLink('http://example.com/', false);
+echo Text::autoUrlLink('http://example.com/', false);
 
 // Return「<a href="http://example.com/" class="foobar">http://example.com/</a>」
-echo Text::AutoUrlLink('http://example.com/', false, 'class="foobar"');
+echo Text::autoUrlLink('http://example.com/', false, 'class="foobar"');
 ````
 
 ***
