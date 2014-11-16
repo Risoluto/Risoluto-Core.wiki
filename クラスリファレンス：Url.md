@@ -18,9 +18,11 @@ Publicなクラス変数はありません。
 
 Publicなクラスメソッドは下記の通りです。
 
+> Risoluto-Core v2.2.0よりメソッド名がcamelCase（lower-camelcase）になりました。それ以前のバージョンでは先頭が大文字です（upper-camelcase）
+
 ***
 
-### GetBaseUrl()
+### getBaseUrl()
 
 #### 概要
 
@@ -37,12 +39,12 @@ Publicなクラスメソッドは下記の通りです。
 #### コード例
 
 ```` php
-echo Url::GetBaseUrl($_SERVER);
+echo Url::getBaseUrl($_SERVER);
 ````
 
 ***
 
-### RedirectTo()
+### redirectTo()
 
 #### 概要
 
@@ -52,7 +54,7 @@ Risoluto内の指定された画面へ遷移する
 
 > Risoluto-Core v2.1.1にてバグは修正され、そのタイミングで機能拡充がなされました。このリファレンスにはRisoluto-Core v2.1.1の情報が記載されています。
 
-> このメソッドは自サイト内でのリダイレクトを行うことを前提に設計されています。他サイトへのリダイレクトにも使おうと思えば使えますが推奨しません。
+> このメソッドは自サイト内でのリダイレクトを行うことを前提に設計されています。他サイトへのリダイレクトにも使おうと思えば使えます。しかし、それは推奨しません。
 
 #### 引数
 
@@ -68,7 +70,7 @@ Risoluto内の指定された画面へ遷移する
 #### コード例
 
 ```` php
-    Url::RedirectTo('FooBar', array('key1' => 'val1', 'key2' => 'val2'), '303');
+    Url::redirectTo('FooBar', array('key1' => 'val1', 'key2' => 'val2'), '303');
 ````
 
 ***
