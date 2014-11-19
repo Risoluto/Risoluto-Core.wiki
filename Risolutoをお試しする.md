@@ -58,7 +58,7 @@ ssh/scp/sftpなら「ssh root@localhost -p 2222」か「vagrant ssh」をお試�
 
 ## 開発者の方へ
 
-Risolutoの開発のためにこのページをご覧の方へ。
+Risolutoの開発のためにこのページをご覧の方へ。現時点でxdebugがうまく動かないことは分かっています。現在その点については改善するよう作業中です。
 
 * Windows/Mac/Linuxなど、すべての環境でそこそこ動くように作っているはずですが、もしなにか問題がある場合は[Risoluto Developersにご連絡ください](https://github.com/Risoluto/Risoluto-Core/issues)
 * 「Vagrantfile」と「setup.sh」は各自開発がしやすいように変更してください（配布物の構成が不適切だと思う場合は、[Risoluto Developersにご連絡ください](https://github.com/Risoluto/Risoluto-Core/issues)）
