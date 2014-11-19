@@ -60,7 +60,9 @@ ssh/scp/sftpなら「ssh root@localhost -p 2222」か「vagrant ssh」をお試�
 
 Risolutoの開発のためにこのページをご覧の方へ。
 
-* 「Vagrantfile」と「setup.sh」は通常は変更せずに使用してください（なにか不都合があればRisoluto Developers内で合意を得てください）
+* Windows/Mac/Linuxなど、すべての環境でそこそこ動くように作っているはずですが、もしなにか問題がある場合は[Risoluto Developersにご連絡ください](https://github.com/Risoluto/Risoluto-Core/issues)
+* 「Vagrantfile」と「setup.sh」は各自開発がしやすいように変更してください（配布物の構成が不適切だと思う場合は、[Risoluto Developersにご連絡ください](https://github.com/Risoluto/Risoluto-Core/issues)）
+* 環境に関する問題を報告する場合は、配布物の標準構成にて再現することを確認してください（あなたのカスタマイズによって生じた問題ではないことを確認してください）
 * ApacheやPHPのコンフィグは「/usr/local/apache2/conf」にあります
 * xdebugのIDEキーは「risoluto_debug」で、ポートは「9000」です
 * ドキュメントルートは「/var/www/public_html」です
