@@ -58,7 +58,7 @@ ssh/scp/sftpなら「ssh root@192.168.56.10」か「vagrant ssh」をお試し�
 
 ## 開発者の方へ
 
-Risolutoの開発のためにこのページをご覧の方へ。現時点でxdebugがうまく動かないことは分かっています。現在その点については改善するよう作業中です。
+Risolutoの開発のためにこのページをご覧の方へ。
 
 * Windows/Mac/Linuxなど、すべての環境でそこそこ動くように作っているはずですが、もしなにか問題がある場合は[Risoluto Developersにご連絡ください](https://github.com/Risoluto/Risoluto-Core/issues)
 * 「Vagrantfile」と「setup.sh」は各自開発がしやすいように変更してください（配布物の構成が不適切だと思う場合は、[Risoluto Developersにご連絡ください](https://github.com/Risoluto/Risoluto-Core/issues)）
@@ -68,7 +68,7 @@ Risolutoの開発のためにこのページをご覧の方へ。現時点でxde
 * ドキュメントルートは「/var/www/public_html」です
 * 「/root/setup_risoluto_by_hand.sh」はGitHubから最新のRisolutoを取得し、動作する様セットアップするシェルスクリプトです
 * 「/root/cleaning_before_create_vagrant_box.sh」は元となるVirtualBoxで構成に変更を加えた際に使用するメンテナンス用シェルスクリプトです。通常は使用する必要はありません
-
+* PhpStormでxdebugを使う場合は、[JetBrains社のサイトからブックマークレットを取得](https://www.jetbrains.com/phpstorm/marklets/)すると便利です（Start Debugのブックマークレットでデバッグできるはずです）
 ***
 
 [戻る](https://github.com/Risoluto/Risoluto-Core/wiki)
