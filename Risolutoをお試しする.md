@@ -23,7 +23,7 @@ Windows環境の方でコマンドラインでSSHが動作しない場合は、�
 
 空ディレクトリを作成したら、その中に下記のファイルをダウンロードして配置します。ファイル名は変更せず、両方のファイルを同じディレクトリ内に格納してください。
 
-* [Vagrantfile](https://docs.google.com/file/d/0B9UPgDUTRV3QRFN2NjFCUWltZGc/edit?pli=1)
+* [Vagrantfile](https://docs.google.com/file/d/0B9UPgDUTRV3Qb3k3R0FWTDZ6MDQ/edit?pli=1)
 * [setup.sh](https://docs.google.com/file/d/0B9UPgDUTRV3QQ2ladFFNR1dWblE/edit?pli=1)
 
 これで準備は整いました。
