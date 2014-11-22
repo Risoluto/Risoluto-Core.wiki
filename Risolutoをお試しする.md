@@ -23,8 +23,8 @@ Windows環境の方でコマンドラインでSSHが動作しない場合は、�
 
 空ディレクトリを作成したら、その中に下記のファイルをダウンロードして配置します。ファイル名は変更せず、両方のファイルを同じディレクトリ内に格納してください。
 
-* [Vagrantfile](https://docs.google.com/file/d/0B9UPgDUTRV3QMkg3ZU1EWnRuYkU/edit?pli=1)
-* [setup.sh](https://docs.google.com/file/d/0B9UPgDUTRV3QLWhUdkpVQUI2ODg/edit?pli=1)
+* [Vagrantfile](https://github.com/Risoluto/Risoluto-DevelopmentSupport/blob/master/Vagrant/Vagrantfile)
+* [setup.sh](https://github.com/Risoluto/Risoluto-DevelopmentSupport/blob/master/Vagrant/setup.sh)
 
 これで準備は整いました。
 
