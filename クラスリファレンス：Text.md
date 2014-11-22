@@ -53,4 +53,29 @@ echo Text::autoUrlLink('http://example.com/', false, 'class="foobar"');
 
 ***
 
+### checkFalseVal()
+
+#### 概要
+
+引数で指定された値がfalse判定されるか否かを判定し、判定される場合は引数で指定されたデフォルト値をそうでない場合は元の値を返す
+
+> このメソッドはRisoluto-Core v2.2.0より追加されました
+
+#### 引数
+
+1. 変換対象となる文字列
+1. リンククリック時に新規Windowでオープンさせるか（省略可能、true：新規ウィンドウ（デフォルト）、false：現在のウィンドウで）
+1. リンクタグに設定するアトリビュート（省略可能、デフォルト：null）
+
+#### 戻り値
+
+引数で指定された元の値または指定されたデフォルト値
+
+#### コード例
+
+```` php
+echo Text::autoUrlLink('ALL YOUR BASE ARE BELONG TO US');
+````
+
+***
 [戻る](https://github.com/Risoluto/Risoluto-Core/wiki)
