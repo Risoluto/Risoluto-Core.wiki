@@ -74,7 +74,7 @@ echo Text::autoUrlLink('http://example.com/', false, 'class="foobar"');
 #### コード例
 
 ```` php
-echo Text::autoUrlLink('ALL YOUR BASE ARE BELONG TO US');
+echo Text::checkFalseVal('ALL YOUR BASE ARE BELONG TO US');
 ````
 
 ***
