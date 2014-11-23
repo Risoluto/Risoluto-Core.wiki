@@ -211,4 +211,28 @@ $obj->revokeAll();
 
 ***
 
+### getRand()
+
+#### 概要
+
+マイクロセコンドの時刻情報をシードに使用し、乱数を生成する
+
+> このメソッドはRisoluto-Core v2.2.0より追加されました
+
+#### 引数
+
+引数はありません
+
+#### 戻り値
+
+生成された乱数値
+
+#### コード例
+
+```` php
+$obj = new Session;
+echo $obj->genRand();
+````
+
+***
 [戻る](https://github.com/Risoluto/Risoluto-Core/wiki)
