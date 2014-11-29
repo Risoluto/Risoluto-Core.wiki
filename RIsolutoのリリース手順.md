@@ -15,7 +15,7 @@ RisolutoではGitHubの機能を使ってリリースファイルを作成して
 1. 「tag version」のところでリリース対象のタグを指定、「Relese title」は「Risoluto-Core vX.Y.Z」、「Describe this release」のところはリリースの概要を書く
 1. 「Publish release」ボタンをクリック
 1. リリースが作成されることを確認する
-1. [Facebookページ](https://www.facebook.com/pages/Risoluto/184154274969159)にて告知を行う（自動的に[Twitter](https://twitter.com/risoluto_dev)にツイートされるはず）
+1. [Facebookページ](https://www.facebook.com/pages/Risoluto/184154274969159)と[Twitter](https://twitter.com/risoluto_dev)にて告知を行う
 
 ***
 
