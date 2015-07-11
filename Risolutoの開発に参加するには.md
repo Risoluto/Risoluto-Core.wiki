@@ -25,9 +25,7 @@ Risolutoには下記のプロジェクトが存在しています。現在は「
 
 * [Risoluto-Core](https://github.com/Risoluto/Risoluto-Core)：Risolutoのメインコンポーネントの開発プロジェクト
 * [Risoluto-Artwork](https://github.com/Risoluto/Risoluto-Artwork)：Risolutoに関連するアートワーク関連のプロジェクト
-* [Risoluto-Admin](https://github.com/Risoluto/Risoluto-Admin)：Risoutoにおける管理機能の開発プロジェクト
-* [Risoluto-SimpleNews](https://github.com/Risoluto/Risoluto-SimpleNews)：Risolutoにおけるニュースモジュールの開発プロジェクト
-* [Risouto-SimpleBlog](https://github.com/Risoluto/Risoluto-SimpleBlog)：Risolutoにおけるブログモジュールの開発プロジェクト
+* [Risoluto-DevelopmentSupport](https://github.com/Risoluto/Risoluto-DevelopmentSupport)：Risoluto自体の開発をサポートするためのプロジェクト
 
 ### Risolutoの開発体制
 
