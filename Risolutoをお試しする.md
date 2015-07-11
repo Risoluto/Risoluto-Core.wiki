@@ -70,6 +70,7 @@ Risolutoの開発のためにこのページをご覧の方へ。
 * 「/root/cleaning_before_create_vagrant_box.sh」は元となるVirtualBoxで構成に変更を加えた際に使用するメンテナンス用シェルスクリプトです。通常は使用する必要はありません
 * PhpStormでxdebugを使う場合は、[JetBrains社のサイトからブックマークレットを取得](https://www.jetbrains.com/phpstorm/marklets/)すると便利です（Start Debugのブックマークレットでデバッグできるはずです）
 * Boxファイルは重要なパッチが出たタイミングやapache/phpのアップデートがあったとき、VirtualBoxのバージョンが上がったときなどをトリガーに定期的に行います（vagrant package --base risoluto-dev --output risoluto-dev_vX.Y.Z.box）
+
 ***
 
 [戻る](https://github.com/Risoluto/Risoluto-Core/wiki)
